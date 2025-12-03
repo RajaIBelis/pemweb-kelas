@@ -3,7 +3,7 @@
 Aplikasi kasir pintar berbasis web untuk pengusaha ultra-mikro dengan fitur AI analytics dan manajemen toko terintegrasi.
 
 ## 🚀 Fitur Utama
-
+## test
 - **Kasir Digital**: Sistem POS lengkap dengan keranjang belanja dan checkout
 - **Manajemen Stok**: Monitoring inventory real-time dengan notifikasi otomatis
 - **Analytics AI**: Insight bisnis cerdas dengan prediksi tren dan rekomendasi
